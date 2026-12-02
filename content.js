@@ -8,18 +8,19 @@
 const CV = {
 
   /* ---------- Header ---------- */
-  name: "[Your Name]",
-  title: "[Your Title, e.g. AI Engineer]",
-  summary: "[One or two sentences about what you do and what you are looking for.]",
-  location: "[City, Country]",
-  email: "[EMAIL]",
-  linkedin: "[LINKEDIN_URL]",
+  name: "Waleed Saeed Mohammed Ahmed",
+  shortName: "Waleed Saeed",          // used in the menu bar and footer
+  title: "AI Agents Developer · Mechatronics Engineer",
+  summary: "I build AI agents that plan, use tools and work together: multi-agent systems, RAG and LLM apps with LangGraph, LlamaIndex and smolagents. Looking for a role in agentic AI.",
+  location: "Utrecht, Netherlands",
+  email: "waleed.saeed.ma@gmail.com",
+  linkedin: "https://www.linkedin.com/in/waleed-saeed-a4155a224",
   github: "https://github.com/waleedsaeedma",
   photo: "img/profile.jpg",
-  cvFile: "cv.pdf",
+  cvFile: "",                         // put "cv.pdf" here once the file is added; empty hides the button
 
   /* ---------- About ---------- */
-  about: "[A short paragraph about you: your background, what you are good at, and what kind of work you want.]",
+  about: "I'm a mechatronics engineer based in Utrecht, and what excites me most in AI is agents and agentic AI: systems that plan, call tools, remember context and work together to finish real tasks. Mechatronics taught me to think in systems, where sensors, control and software only work if every part fits together, and I bring the same thinking to building agents. Since moving into AI I have built agent projects ranging from a VS Code code reviewer and a customer support agent with human-in-the-loop escalation to multilingual RAG and multi-agent route planning, and completed courses from Hugging Face, LangChain and DeepLearning.AI along the way. I'm looking for a role where I can design, build and ship agentic AI systems.",
 
   /* ---------- Skills (each group is one box) ---------- */
   skills: [
@@ -51,9 +52,9 @@ const CV = {
   /* ---------- Education (newest first) ---------- */
   education: [
     {
-      title: "[Degree / Course]",
-      org: "[School / University]",
-      date: "[Year] – [Year]",
+      title: "Mechatronics Engineering",
+      org: "",
+      date: "",
       bullets: []
     }
   ],
@@ -173,7 +174,6 @@ const CV = {
 
   /* ---------- Languages (percent = length of the bar) ---------- */
   languages: [
-    { name: "[Language]", level: "[Native / Fluent / Basic]", percent: 100 },
-    { name: "[Language]", level: "[Native / Fluent / Basic]", percent: 80 }
+    // { name: "English", level: "Fluent", percent: 90 },
   ]
 };

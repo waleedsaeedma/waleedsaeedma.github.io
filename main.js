@@ -16,8 +16,8 @@ function timeline(items) {
   return items.map((x) => `
     <div class="item card">
       <div class="head">
-        <div><h3>${x.title}</h3><div class="org">${x.org}</div></div>
-        <span class="date">${x.date}</span>
+        <div><h3>${x.title}</h3>${x.org ? `<div class="org">${x.org}</div>` : ""}</div>
+        ${x.date ? `<span class="date">${x.date}</span>` : ""}
       </div>
       ${x.bullets && x.bullets.length ? `<ul>${x.bullets.map((b) => `<li>${b}</li>`).join("")}</ul>` : ""}
     </div>`).join("");
@@ -27,6 +27,7 @@ function render() {
   const c = CV;
   document.title = `${c.name} | CV`;
   document.querySelectorAll("[data-name]").forEach((el) => (el.textContent = c.name));
+  document.querySelectorAll("[data-short-name]").forEach((el) => (el.textContent = c.shortName || c.name));
 
   /* Header */
   $("photo").src = c.photo;
@@ -35,7 +36,7 @@ function render() {
   $("summary").innerHTML = c.summary;
   $("meta").innerHTML = `<span>${ICONS.pin}${c.location}</span>`;
   $("actions").innerHTML = `
-    <a class="btn" href="${c.cvFile}" download>${ICONS.download} Download CV</a>
+    ${c.cvFile ? `<a class="btn" href="${c.cvFile}" download>${ICONS.download} Download CV</a>` : ""}
     <a class="icon-link" href="${c.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICONS.linkedin}</a>
     <a class="icon-link" href="${c.github}" target="_blank" rel="noopener" aria-label="GitHub">${ICONS.github}</a>
     <a class="icon-link" href="mailto:${c.email}" aria-label="Email">${ICONS.mail}</a>`;
@@ -83,6 +84,16 @@ function render() {
     ["Location", ICONS.pin.replace("i-sm", "i"), `<b>${c.location}</b>`]
   ].map(([label, icon, value]) => `
     <div class="card contact-item"><div class="ic">${icon}</div><div><small>${label}</small>${value}</div></div>`).join("");
+
+  /* Hide any section whose list in content.js is empty */
+  [["skills", c.skills], ["experience", c.experience], ["education", c.education],
+   ["courses", c.courses], ["projects", c.projects], ["languages", c.languages]]
+    .forEach(([id, list]) => {
+      if (!list || !list.length) {
+        $(id).hidden = true;
+        document.querySelectorAll(`.nav a[href="#${id}"]`).forEach((a) => (a.parentElement.hidden = true));
+      }
+    });
 
   $("year").textContent = new Date().getFullYear();
 }
