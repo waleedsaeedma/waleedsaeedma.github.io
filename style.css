@@ -150,6 +150,20 @@ section + section { border-top: 1px solid var(--line); }
 .project p { color: var(--muted); font-size: 14.5px; flex: 1; }
 .project .more { font-size: 14px; font-weight: 600; color: var(--accent); display: inline-flex; align-items: center; gap: 6px; }
 
+/* Courses */
+.course-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
+.course { display: flex; align-items: center; gap: 16px; transition: transform .18s; }
+.course:hover { transform: translateY(-3px); }
+.course .logo {
+  width: 56px; height: 56px; flex-shrink: 0; border-radius: 14px;
+  background: #f3f5fa; border: 1px solid var(--line);
+  display: grid; place-items: center;
+}
+.course .logo img { width: 32px; height: 32px; object-fit: contain; }
+.course h3 { font-size: 16px; line-height: 1.3; margin-bottom: 2px; }
+.course .provider { color: var(--muted); font-size: 14px; }
+.course .cert { font-size: 13.5px; font-weight: 600; display: inline-block; margin-top: 4px; }
+
 /* Languages */
 .lang-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
 .lang .level { color: var(--muted); font-size: 14px; }
