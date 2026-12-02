@@ -10,7 +10,6 @@ const ICONS = {
 
 const $ = (id) => document.getElementById(id);
 const tags = (list) => `<div class="tags">${list.map((t) => `<span class="tag">${t}</span>`).join("")}</div>`;
-const shortUrl = (u) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 
 function timeline(items) {
   return items.map((x) => `
@@ -27,19 +26,15 @@ function render() {
   const c = CV;
   document.title = `${c.name} | CV`;
   document.querySelectorAll("[data-name]").forEach((el) => (el.textContent = c.name));
-  document.querySelectorAll("[data-short-name]").forEach((el) => (el.textContent = c.shortName || c.name));
 
   /* Header */
   $("photo").src = c.photo;
   $("photo").alt = `Photo of ${c.name}`;
   $("title").textContent = c.title;
-  $("summary").innerHTML = c.summary;
   $("meta").innerHTML = `<span>${ICONS.pin}${c.location}</span>`;
-  $("actions").innerHTML = `
-    ${c.cvFile ? `<a class="btn" href="${c.cvFile}" download>${ICONS.download} Download CV</a>` : ""}
-    <a class="icon-link" href="${c.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn">${ICONS.linkedin}</a>
-    <a class="icon-link" href="${c.github}" target="_blank" rel="noopener" aria-label="GitHub">${ICONS.github}</a>
-    <a class="icon-link" href="mailto:${c.email}" aria-label="Email">${ICONS.mail}</a>`;
+  $("actions").innerHTML = c.cvFile
+    ? `<a class="btn" href="${c.cvFile}" download>${ICONS.download} Download CV</a>` : "";
+  $("actions").hidden = !c.cvFile;
 
   /* Sections */
   $("about-text").innerHTML = c.about;
@@ -77,13 +72,13 @@ function render() {
     <div class="card lang"><h3>${l.name}</h3><div class="level">${l.level}</div>
     <div class="bar"><span style="width:${l.percent}%"></span></div></div>`).join("");
 
+  /* Contact: icons only, each opens its link */
   $("contact-list").innerHTML = [
-    ["Email", ICONS.mail, `<a href="mailto:${c.email}">${c.email}</a>`],
-    ["LinkedIn", ICONS.linkedin, `<a href="${c.linkedin}" target="_blank" rel="noopener">${shortUrl(c.linkedin)}</a>`],
-    ["GitHub", ICONS.github, `<a href="${c.github}" target="_blank" rel="noopener">${shortUrl(c.github)}</a>`],
-    ["Location", ICONS.pin.replace("i-sm", "i"), `<b>${c.location}</b>`]
-  ].map(([label, icon, value]) => `
-    <div class="card contact-item"><div class="ic">${icon}</div><div><small>${label}</small>${value}</div></div>`).join("");
+    ["LinkedIn", ICONS.linkedin, c.linkedin, true],
+    ["GitHub", ICONS.github, c.github, true],
+    ["Email", ICONS.mail, `mailto:${c.email}`, false]
+  ].map(([label, icon, href, newTab]) => `
+    <a class="contact-icon" href="${href}" ${newTab ? 'target="_blank" rel="noopener"' : ""} aria-label="${label}" title="${label}">${icon}</a>`).join("");
 
   /* Hide any section whose list in content.js is empty */
   [["skills", c.skills], ["experience", c.experience], ["education", c.education],

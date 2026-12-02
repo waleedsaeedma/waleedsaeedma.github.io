@@ -9,9 +9,7 @@ const CV = {
 
   /* ---------- Header ---------- */
   name: "Waleed Saeed Mohammed Ahmed",
-  shortName: "Waleed Saeed",          // used in the menu bar and footer
   title: "AI Agents Developer · Mechatronics Engineer",
-  summary: "I build AI agents that plan, use tools and work together: multi-agent systems, RAG and LLM apps with LangGraph, LlamaIndex and smolagents. Looking for a role in agentic AI.",
   location: "Utrecht, Netherlands",
   email: "waleed.saeed.ma@gmail.com",
   linkedin: "https://www.linkedin.com/in/waleed-saeed-a4155a224",
@@ -20,7 +18,7 @@ const CV = {
   cvFile: "",                         // put "cv.pdf" here once the file is added; empty hides the button
 
   /* ---------- About ---------- */
-  about: "I'm a mechatronics engineer based in Utrecht, and what excites me most in AI is agents and agentic AI: systems that plan, call tools, remember context and work together to finish real tasks. Mechatronics taught me to think in systems, where sensors, control and software only work if every part fits together, and I bring the same thinking to building agents. Since moving into AI I have built agent projects ranging from a VS Code code reviewer and a customer support agent with human-in-the-loop escalation to multilingual RAG and multi-agent route planning, and completed courses from Hugging Face, LangChain and DeepLearning.AI along the way. I'm looking for a role where I can design, build and ship agentic AI systems.",
+  about: "Mechatronics Engineer passionate about <b>Agentic AI and multi-agent systems</b>, focused on building intelligent agents that reason, plan, use tools, and collaborate to solve real-world problems. Experienced in hands-on projects involving AI agents, RAG, and agent orchestration. Interested in AI Engineering and building reliable, context-aware agentic applications.",
 
   /* ---------- Skills (each group is one box) ---------- */
   skills: [
