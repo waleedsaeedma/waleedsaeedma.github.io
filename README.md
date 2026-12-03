@@ -17,7 +17,18 @@ Keep a comma between blocks. Items show on the page in the same order as in the 
 | Skill | `skills` (one list, add a name in quotes) | – |
 | Degree | `education` | – |
 
-To change the photo or CV, replace `img/profile.jpg` or `cv.pdf` (keep the same file names).
+To change the photo, replace `img/profile.jpg` (keep the same file name).
+
+## The downloadable CV (`cv.pdf`)
+
+`cv.pdf` is the website itself saved as a PDF (A4, 2 pages, projects without pictures).
+**After changing `content.js`, make it again** so the PDF matches the site:
+
+```
+"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --no-pdf-header-footer --virtual-time-budget=5000 --print-to-pdf="C:\Users\AD23\waleedsaeedma.github.io\cv.pdf" "file:///C:/Users/AD23/waleedsaeedma.github.io/index.html"
+```
+
+Or open the site in a browser, press Ctrl+P, choose "Save as PDF" and turn off "Headers and footers".
 
 ## Publish a change
 
