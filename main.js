@@ -44,7 +44,7 @@ function render() {
       .map(([k, url]) => `<dt class="print-only">${k}</dt><dd class="print-only"><a href="${url}">${url.replace(/^https?:\/\/(www\.)?/, "")}</a></dd>`)
       .join("");
   $("actions").innerHTML = c.cvFile
-    ? `<a class="btn" href="${c.cvFile}" target="_blank" rel="noopener">${ICONS.download} Download CV</a>` : "";
+    ? `<a class="btn" href="${c.cvFile}?v=${Date.now()}" target="_blank" rel="noopener">${ICONS.download} Download CV</a>` : "";
   $("actions").hidden = !c.cvFile;
 
   /* Sections */
