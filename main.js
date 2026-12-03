@@ -54,11 +54,11 @@ function render() {
       </div>
     </div>`).join("");
 
-  $("projects-list").innerHTML = c.projects.map((p, i) => `
+  $("projects-list").innerHTML = c.projects.map((p) => `
     <a class="project" href="${p.url}" target="_blank" rel="noopener">
       ${p.image
         ? `<div class="thumb"><img src="${p.image}" alt="${p.name}" loading="lazy"></div>`
-        : `<div class="cover c${(i % 7) + 1}"><span class="kicker">${p.kicker}</span><span class="big">${p.cover || p.name}</span></div>`}
+        : `<div class="cover"><span class="kicker">${p.kicker}</span><span class="big">${p.cover || p.name}</span></div>`}
       <div class="body">
         <h3>${p.name}</h3>
         <p>${p.description}</p>
