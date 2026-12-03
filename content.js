@@ -108,7 +108,7 @@ const CV = {
     {
       name: "Study Coach",
       url: "https://github.com/waleedsaeedma/study-coach",
-      image: "",
+      image: "img/projects/study-coach.png",
       kicker: "AI Tutor", cover: "Study Coach",
       description: "AI study tutor that explains your PDF notes, quizzes you, remembers weak topics and talks live in English or Dutch.",
       tags: ["LangGraph", "Voice", "Memory"]
@@ -116,7 +116,7 @@ const CV = {
     {
       name: "EventScout",
       url: "https://github.com/waleedsaeedma/calendar-event-pipeline",
-      image: "",
+      image: "img/projects/eventscout.png",
       kicker: "Event Finder", cover: "EventScout",
       description: "Turns requests like “find me a music event in Utrecht” into real event cards with ticket links, then adds them to Google Calendar and confirms by Gmail.",
       tags: ["Python", "Web search", "Google APIs"]
