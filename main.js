@@ -30,10 +30,14 @@ function render() {
   /* Header */
   $("photo").src = c.photo;
   $("photo").alt = `Photo of ${c.name}`;
-  $("title").textContent = c.title;
-  $("meta").innerHTML = `
-    <span>${ICONS.mail.replace('class="i"', 'class="i-sm"')}<a href="mailto:${c.email}">${c.email}</a></span>
-    <span>${ICONS.pin}${c.location}</span>`;
+  $("details").innerHTML = [
+    ["Name", `<h1>${c.name}</h1>`],
+    ["Title", c.title],
+    ["Email", `<a href="mailto:${c.email}">${c.email}</a>`],
+    ["Address", c.location],
+    ["Nationality", c.nationality],
+    ["Born", c.born]
+  ].filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
   $("actions").innerHTML = c.cvFile
     ? `<a class="btn" href="${c.cvFile}" download>${ICONS.download} Download CV</a>` : "";
   $("actions").hidden = !c.cvFile;

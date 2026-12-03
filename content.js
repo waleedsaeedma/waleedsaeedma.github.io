@@ -11,6 +11,8 @@ const CV = {
   name: "Waleed Saeed Mohammed Ahmed",
   title: "AI Agents Developer · Mechatronics Engineer",
   location: "Utrecht, Netherlands",
+  nationality: "Yemeni",
+  born: "1998, Taiz, Yemen",
   email: "waleed.saeed.ma@gmail.com",
   linkedin: "https://www.linkedin.com/in/waleed-saeed-a4155a224",
   github: "https://github.com/waleedsaeedma",
