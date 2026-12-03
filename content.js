@@ -54,38 +54,34 @@ const CV = {
     }
   ],
 
-  /* ---------- Courses & certificates ----------
+  /* ---------- Courses ----------
      logo: a file in img/logos/  (huggingface.svg, langchain.svg,
            pytorch.svg, deeplearningai.png ... add new logos there)
-     year and link are optional: leave "" to hide them.          */
+     year is optional: leave "" to hide it.                       */
   courses: [
     {
       name: "AI Agents Course",
       provider: "Hugging Face",
       logo: "img/logos/huggingface.svg",
-      year: "",
-      link: ""
+      year: ""
     },
     {
       name: "LangGraph",
       provider: "LangChain",
       logo: "img/logos/langchain.svg",
-      year: "",
-      link: ""
+      year: ""
     },
     {
       name: "PyTorch for Deep Learning",
       provider: "DeepLearning.AI",
       logo: "img/logos/deeplearningai.png",
-      year: "",
-      link: ""
+      year: ""
     },
     {
       name: "MCP Course",
       provider: "Hugging Face",
       logo: "img/logos/huggingface.svg",
-      year: "",
-      link: ""
+      year: ""
     }
   ],
 

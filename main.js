@@ -42,7 +42,7 @@ function render() {
     + `<dt class="print-only">LinkedIn</dt><dd class="print-only">${c.linkedin.replace(/^https?:\/\/(www\.)?/, "")}</dd>`
     + `<dt class="print-only">GitHub</dt><dd class="print-only">${c.github.replace(/^https?:\/\//, "")}</dd>`;
   $("actions").innerHTML = c.cvFile
-    ? `<a class="btn" href="${c.cvFile}" download="${c.name.replace(/ /g, "-")}-CV.pdf">${ICONS.download} Download CV</a>` : "";
+    ? `<a class="btn" href="${c.cvFile}" target="_blank" rel="noopener">${ICONS.download} Download CV</a>` : "";
   $("actions").hidden = !c.cvFile;
 
   /* Sections */
@@ -59,7 +59,6 @@ function render() {
       <div>
         <h3>${k.name}</h3>
         <div class="provider">${k.provider}${k.year ? ` · ${k.year}` : ""}</div>
-        ${k.link ? `<a class="cert" href="${k.link}" target="_blank" rel="noopener">View certificate →</a>` : ""}
       </div>
     </div>`).join("");
 
