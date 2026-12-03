@@ -14,7 +14,7 @@ Keep a comma between blocks. Items show on the page in the same order as in the 
 | Course or certificate | `courses` | the provider's logo in `img/logos/` (if it's a new provider) |
 | Project | `projects` | a screenshot in `img/projects/` (optional; without one you get a colored cover) |
 | Job or experience | `experience` (newest first) | – |
-| Skill | `skills` → `items` | – |
+| Skill | `skills` (one list, add a name in quotes) | – |
 | Degree | `education` | – |
 
 To change the photo or CV, replace `img/profile.jpg` or `cv.pdf` (keep the same file names).

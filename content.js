@@ -20,16 +20,11 @@ const CV = {
   /* ---------- About ---------- */
   about: "Mechatronics Engineer passionate about <b>Agentic AI and multi-agent systems</b>, focused on building intelligent agents that reason, plan, use tools, and collaborate to solve real-world problems. Experienced in hands-on projects involving AI agents, RAG, and agent orchestration. Interested in AI Engineering and building reliable, context-aware agentic applications.",
 
-  /* ---------- Skills (each group is one box) ---------- */
+  /* ---------- Skills (one list, shown in this order) ---------- */
   skills: [
-    {
-      group: "AI & Agents",
-      items: ["LangGraph", "LlamaIndex", "smolagents", "RAG", "Multi-agent systems", "MCP", "OpenAI API", "Human-in-the-loop"]
-    },
-    {
-      group: "Machine Learning & Engineering",
-      items: ["Python", "PyTorch", "Hugging Face", "Embeddings", "Chroma", "Streamlit", "Google APIs", "Git & GitHub"]
-    }
+    "Python", "PyTorch", "LangGraph", "LlamaIndex", "smolagents", "MCP",
+    "RAG", "Multi-agent systems", "OpenAI API", "Hugging Face", "Chroma",
+    "Embeddings", "Git & GitHub"
   ],
 
   /* ---------- Work experience (newest first) ---------- */

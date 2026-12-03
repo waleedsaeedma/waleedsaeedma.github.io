@@ -39,8 +39,7 @@ function render() {
   /* Sections */
   $("about-text").innerHTML = c.about;
 
-  $("skills-list").innerHTML = c.skills.map((s) => `
-    <div class="card"><h3>${s.group}</h3>${tags(s.items)}</div>`).join("");
+  $("skills-list").innerHTML = tags(c.skills);
 
   $("experience-list").innerHTML = timeline(c.experience);
   $("education-list").innerHTML = timeline(c.education);
