@@ -33,7 +33,7 @@ function render() {
   $("details").innerHTML = [
     ["Name", `<h1>${c.name}</h1>`],
     ["Title", c.title],
-    ["Email", `<a href="mailto:${c.email}">${c.email}</a>`],
+    ["Email", `<a href="mailto:${c.email}">${c.email.replace("@", "<wbr>@")}</a>`],
     ["Address", c.location],
     ["Nationality", c.nationality],
     ["Born", c.born]
@@ -100,3 +100,16 @@ function render() {
 }
 
 render();
+
+/* Phone menu: the button on the right opens the list of sections */
+(function () {
+  const btn = document.querySelector(".menu-btn");
+  const menu = $("menu");
+  const setOpen = (open) => {
+    menu.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open);
+  };
+  btn.addEventListener("click", (e) => { e.stopPropagation(); setOpen(!menu.classList.contains("open")); });
+  menu.addEventListener("click", () => setOpen(false));
+  document.addEventListener("click", (e) => { if (!menu.contains(e.target)) setOpen(false); });
+})();
