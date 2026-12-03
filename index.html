@@ -15,31 +15,31 @@
 
   <nav class="nav">
     <div class="container">
-      <button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">
-        <svg class="i" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
-      </button>
-      <ul onclick="this.classList.remove('open')">
+      <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#courses">Courses</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
   </nav>
 
-  <header class="hero" id="top">
+  <section class="profile" id="top">
     <div class="container">
-      <img class="avatar" id="photo" alt="">
-      <div>
-        <h1 data-name></h1>
-        <div class="role" id="title"></div>
-        <div class="meta" id="meta"></div>
-        <div class="actions" id="actions"></div>
+      <div class="card profile-card">
+        <img class="avatar" id="photo" alt="">
+        <div class="profile-info">
+          <h1 data-name></h1>
+          <div class="role" id="title"></div>
+          <div class="meta" id="meta"></div>
+          <div class="actions" id="actions"></div>
+        </div>
       </div>
     </div>
-  </header>
+  </section>
 
   <main>
     <section class="about" id="about">

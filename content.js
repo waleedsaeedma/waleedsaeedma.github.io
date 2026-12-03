@@ -165,11 +165,11 @@ const CV = {
     }
   ],
 
-  /* ---------- Languages (percent = length of the bar) ---------- */
+  /* ---------- Languages ---------- */
   languages: [
-    { name: "Arabic",  level: "Native",          percent: 100 },
-    { name: "Turkish", level: "C2 · Proficient", percent: 95 },
-    { name: "English", level: "Advanced",        percent: 85 },
-    { name: "Dutch",   level: "A1 · Beginner",   percent: 15 }
+    { name: "Arabic",  level: "Native" },
+    { name: "Turkish", level: "C2" },
+    { name: "English", level: "Advanced" },
+    { name: "Dutch",   level: "A1" }
   ]
 };

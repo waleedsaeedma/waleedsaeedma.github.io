@@ -31,7 +31,9 @@ function render() {
   $("photo").src = c.photo;
   $("photo").alt = `Photo of ${c.name}`;
   $("title").textContent = c.title;
-  $("meta").innerHTML = `<span>${ICONS.pin}${c.location}</span>`;
+  $("meta").innerHTML = `
+    <span>${ICONS.mail.replace('class="i"', 'class="i-sm"')}<a href="mailto:${c.email}">${c.email}</a></span>
+    <span>${ICONS.pin}${c.location}</span>`;
   $("actions").innerHTML = c.cvFile
     ? `<a class="btn" href="${c.cvFile}" download>${ICONS.download} Download CV</a>` : "";
   $("actions").hidden = !c.cvFile;
@@ -68,8 +70,7 @@ function render() {
     </a>`).join("");
 
   $("languages-list").innerHTML = c.languages.map((l) => `
-    <div class="card lang"><h3>${l.name}</h3><div class="level">${l.level}</div>
-    <div class="bar"><span style="width:${l.percent}%"></span></div></div>`).join("");
+    <div class="card lang"><b>${l.name}</b><span class="level">${l.level}</span></div>`).join("");
 
   /* Contact: icons only, each opens its link */
   $("contact-list").innerHTML = [
