@@ -64,7 +64,7 @@ function render() {
     </div>`).join("");
 
   $("projects-list").innerHTML = c.projects.map((p) => `
-    <a class="project" href="${p.url}" target="_blank" rel="noopener">
+    <a class="project${p.inPdf === false ? " no-print" : ""}" href="${p.url}" target="_blank" rel="noopener">
       ${p.image
         ? `<div class="thumb"><img src="${p.image}" alt="${p.name}" loading="lazy"></div>`
         : `<div class="cover"><span class="kicker">${p.kicker}</span><span class="big">${p.cover || p.name}</span></div>`}

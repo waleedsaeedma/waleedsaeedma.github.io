@@ -21,7 +21,8 @@ To change the photo, replace `img/profile.jpg` (keep the same file name).
 
 ## The downloadable CV (`cv.pdf`)
 
-`cv.pdf` is the website itself saved as a PDF (A4, 2 pages, projects without pictures).
+`cv.pdf` is the website itself saved as a PDF (A4, 2 pages). In the PDF, projects are a plain list (name + short explanation),
+and a project with `inPdf: false` in `content.js` appears on the website only.
 **After changing `content.js`, make it again** so the PDF matches the site:
 
 ```

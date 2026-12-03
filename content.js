@@ -10,7 +10,7 @@ const CV = {
   /* ---------- Header ---------- */
   name: "Waleed Saeed Mohammed Ahmed",
   title: "AI Agents Developer · Mechatronics Engineer",
-  location: "Utrecht, Netherlands",
+  location: "Hoogstraat 8, 3956 NB Leersum, Netherlands",
   nationality: "Yemeni",
   born: "1998, Taiz, Yemen",
   email: "waleed.saeed.ma@gmail.com",
@@ -90,6 +90,7 @@ const CV = {
   ],
 
   /* ---------- Projects gallery ----------
+     inPdf: false  -> the project is shown on the website but left out of cv.pdf
      image: a screenshot in img/projects/  (leave "" to get a colored
             cover with the "kicker" and "cover" text instead)        */
   projects: [
@@ -127,6 +128,7 @@ const CV = {
     },
     {
       name: "Drone Multi-Agent Delivery",
+      inPdf: false,          // shown on the website only, not in cv.pdf
       url: "https://github.com/waleedsaeedma/drone-multi-agent",
       image: "",
       kicker: "Multi-Agent", cover: "Drone Delivery Analysis",
@@ -135,6 +137,7 @@ const CV = {
     },
     {
       name: "Darwin RAG Agent",
+      inPdf: false,          // shown on the website only, not in cv.pdf
       url: "https://github.com/waleedsaeedma/RAG-_using_llamaindex",
       image: "",
       kicker: "Multilingual RAG", cover: "Darwin RAG Agent",
@@ -143,6 +146,7 @@ const CV = {
     },
     {
       name: "Reinforcement Learning RAG Agent",
+      inPdf: false,          // shown on the website only, not in cv.pdf
       url: "https://github.com/waleedsaeedma/huggingface-code-agent",
       image: "",
       kicker: "Code Agent", cover: "Reinforcement Learning RAG",
