@@ -38,9 +38,11 @@ function render() {
     ["Nationality", c.nationality],
     ["Born", c.born]
   ].filter(([, v]) => v).map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")
-    /* only in the PDF / printed version, where the contact icons can't be clicked */
-    + `<dt class="print-only">LinkedIn</dt><dd class="print-only">${c.linkedin.replace(/^https?:\/\/(www\.)?/, "")}</dd>`
-    + `<dt class="print-only">GitHub</dt><dd class="print-only">${c.github.replace(/^https?:\/\//, "")}</dd>`;
+    /* only in the PDF / printed version: clickable links (the contact icons are hidden there) */
+    + [["Website", c.website], ["LinkedIn", c.linkedin], ["GitHub", c.github]]
+      .filter(([, url]) => url)
+      .map(([k, url]) => `<dt class="print-only">${k}</dt><dd class="print-only"><a href="${url}">${url.replace(/^https?:\/\/(www\.)?/, "")}</a></dd>`)
+      .join("");
   $("actions").innerHTML = c.cvFile
     ? `<a class="btn" href="${c.cvFile}" target="_blank" rel="noopener">${ICONS.download} Download CV</a>` : "";
   $("actions").hidden = !c.cvFile;

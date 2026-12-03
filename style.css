@@ -308,6 +308,7 @@ footer { color: var(--on-bg-muted); text-align: center; padding: 10px 0 22px; fo
   .container { width: 100%; }
   .nav, .menu-btn, .actions, #contact, footer { display: none !important; }
   .print-only { display: block; }
+  .details a { color: var(--accent); }
   .no-print { display: none !important; }
   section { padding: 12px 0; }
   .profile { padding-top: 0; }

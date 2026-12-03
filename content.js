@@ -16,6 +16,7 @@ const CV = {
   email: "waleed.saeed.ma@gmail.com",
   linkedin: "https://www.linkedin.com/in/waleed-saeed-a4155a224",
   github: "https://github.com/waleedsaeedma",
+  website: "https://waleedsaeedma.github.io",
   photo: "img/profile.jpg",
   cvFile: "cv.pdf",
 
@@ -150,7 +151,7 @@ const CV = {
     {
       name: "Flower Classifier (PyTorch)",
       url: "https://github.com/waleedsaeedma/flower-classifier-pytorch",
-      image: "",
+      image: "img/projects/flower-classifier.jpg",
       kicker: "Computer Vision", cover: "Flower Classifier",
       description: "Step-by-step PyTorch project: from raw, messy image files to a trained classifier on Oxford Flowers 102.",
       tags: ["PyTorch", "CNN", "Image data"]
