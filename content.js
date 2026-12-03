@@ -24,9 +24,7 @@ const CV = {
 
   /* ---------- Skills (one list, shown in this order) ---------- */
   skills: [
-    "Python", "PyTorch", "LangGraph", "LlamaIndex", "smolagents", "MCP",
-    "RAG", "Multi-agent systems", "OpenAI API", "Hugging Face", "Chroma",
-    "Embeddings", "Git & GitHub"
+    "Python", "PyTorch", "LangGraph", "MCP", "RAG", "Multi-agent systems", "Hugging Face"
   ],
 
   /* ---------- Work experience (newest first) ---------- */
