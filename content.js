@@ -17,7 +17,7 @@ const CV = {
   linkedin: "https://www.linkedin.com/in/waleed-saeed-a4155a224",
   github: "https://github.com/waleedsaeedma",
   photo: "img/profile.jpg",
-  cvFile: "",                         // put "cv.pdf" here once the file is added; empty hides the button
+  cvFile: "cv.pdf",
 
   /* ---------- About ---------- */
   about: "Mechatronics Engineer passionate about <b>Agentic AI and multi-agent systems</b>, focused on building intelligent agents that reason, plan, use tools, and collaborate to solve real-world problems. Experienced in hands-on projects involving AI agents, RAG, and agent orchestration. Interested in AI Engineering and building reliable, context-aware agentic applications.",

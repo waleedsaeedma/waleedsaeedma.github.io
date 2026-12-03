@@ -190,10 +190,26 @@ footer { background: var(--hero); color: #a9bdb8; text-align: center; padding: 1
   section { padding: 24px 0; }
 }
 
+.print-only { display: none; }
+
 /* ---------- Printing / Save as PDF ---------- */
+@page { size: A4; margin: 12mm 10mm; }
 @media print {
-  .nav, .actions .btn { display: none; }
-  .profile-card { border: 0; padding: 0; }
-  .project { break-inside: avoid; }
-  .card { box-shadow: none; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { font-size: 12.5px; background: #fff; }
+  .container { width: 100%; }
+  .nav, .actions, #contact { display: none !important; }
+  .print-only { display: block; }
+  section { padding: 12px 0; }
+  section + section { border-top: 0; }
+  .profile { padding-top: 0; }
+  .card, .project { box-shadow: none; }
+  .item, .course, .project, .lang, .profile-card { break-inside: avoid; }
+  .section-title { break-after: avoid; }
+  .gallery { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .project:hover { transform: none; }
+  .project .more { display: none; }
+  .project .thumb, .project .cover { display: none; }
+  .project .body { padding: 10px 12px; gap: 5px; }
+  footer { display: none; }
 }
