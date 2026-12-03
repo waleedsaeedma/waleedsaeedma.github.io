@@ -50,9 +50,9 @@ const CV = {
   /* ---------- Education (newest first) ---------- */
   education: [
     {
-      title: "Mechatronics Engineering",
-      org: "",
-      date: "",
+      title: "B.Sc. Mechatronics Engineering",
+      org: "Erciyes University, Kayseri, Türkiye",
+      date: "Graduated 2026",
       bullets: []
     }
   ],
@@ -172,6 +172,9 @@ const CV = {
 
   /* ---------- Languages (percent = length of the bar) ---------- */
   languages: [
-    // { name: "English", level: "Fluent", percent: 90 },
+    { name: "Arabic",  level: "Native",          percent: 100 },
+    { name: "Turkish", level: "C2 · Proficient", percent: 95 },
+    { name: "English", level: "Advanced",        percent: 85 },
+    { name: "Dutch",   level: "A1 · Beginner",   percent: 15 }
   ]
 };
