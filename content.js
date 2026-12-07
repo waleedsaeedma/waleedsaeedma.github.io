@@ -35,6 +35,7 @@ const CV = {
       org: "Self-directed",
       date: "Sep 2026 – Present",
       bullets: [
+        "Built <b>My AI Assistant</b>, a Windows desktop AI agent (LangGraph, Gemini, MCP) that works with your files, the web and reminders; local privacy guards and approval cards protect personal data, and it ships as a one-click installer.",
         "Built an <b>AI code reviewer</b> VS Code extension: LangGraph agents check Python for security and pattern issues, using code context from AST and Chroma; tested against code with planted bugs.",
         "Built a <b>customer support agent</b> that answers from real policy documents (RAG), recommends products, remembers customers across chats and hands refund requests to a human.",
         "Built <b>Study Coach</b>, an AI tutor that explains your PDF notes, quizzes you, tracks weak topics and talks live in English and Dutch.",
@@ -89,6 +90,14 @@ const CV = {
      image: a screenshot in img/projects/  (leave "" to get a colored
             cover with the "kicker" and "cover" text instead)        */
   projects: [
+    {
+      name: "My AI Assistant",
+      url: "https://github.com/waleedsaeedma/my-ai-assistant-windows",
+      image: "img/projects/my-ai-assistant.jpg",
+      kicker: "Desktop AI Agent", cover: "My AI Assistant",
+      description: "Windows AI agent (Alt+A from any app) that works with files, the web, tasks and your screen. Privacy guards check files on the PC first, risky steps need your OK. Installer included.",
+      tags: ["LangGraph", "MCP", "Privacy"]
+    },
     {
       name: "AI Code Reviewer",
       url: "https://github.com/waleedsaeedma/ai-code-reviewer",
