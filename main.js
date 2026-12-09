@@ -115,3 +115,58 @@ render();
   menu.addEventListener("click", () => setOpen(false));
   document.addEventListener("click", (e) => { if (!menu.contains(e.target)) setOpen(false); });
 })();
+
+/* Menu highlight: a silver glass pill slides to the section you are reading.
+   Home (the profile card) is highlighted when the page opens. */
+(function () {
+  const menu = $("menu");
+  const links = [...menu.querySelectorAll("a")];
+  const current = document.querySelector(".nav-current");
+  const glow = document.createElement("li");
+  glow.className = "nav-glow";
+  glow.setAttribute("aria-hidden", "true");
+  menu.prepend(glow);
+
+  let active = null;
+  const place = () => {
+    if (!active || !active.offsetWidth) return;
+    glow.style.width = active.offsetWidth + "px";
+    glow.style.transform = `translateX(${active.offsetLeft}px)`;
+    glow.classList.add("ready");
+  };
+  const setActive = (a) => {
+    if (!a || a === active) return;
+    links.forEach((l) => l.classList.toggle("active", l === a));
+    active = a;
+    if (current) current.innerHTML = a.innerHTML;   // phone: name (and icon) of the current section
+    place();
+  };
+
+  const visible = () => links.filter((a) => !a.parentElement.hidden && document.querySelector(a.getAttribute("href")));
+  const spy = () => {
+    const list = visible();
+    if (!list.length) return;
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+    if (atBottom) return setActive(list[list.length - 1]);
+    let pick = list[0];
+    for (const a of list) {
+      const sec = document.querySelector(a.getAttribute("href"));
+      if (sec.getBoundingClientRect().top <= 110) pick = a;
+    }
+    setActive(pick);
+  };
+
+  // A click picks its item at once and holds it until the smooth scroll stops.
+  let locked = false, idle;
+  links.forEach((a) => a.addEventListener("click", () => { locked = true; setActive(a); clearTimeout(idle); idle = setTimeout(() => (locked = false), 900); }));
+  let ticking = false;
+  window.addEventListener("scroll", () => {
+    if (locked) { clearTimeout(idle); idle = setTimeout(() => (locked = false), 150); return; }
+    if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; spy(); }); }
+  }, { passive: true });
+  window.addEventListener("resize", place);
+  if (document.fonts) document.fonts.ready.then(place);
+
+  setActive(links[0]);
+  spy();
+})();
