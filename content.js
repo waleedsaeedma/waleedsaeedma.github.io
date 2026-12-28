@@ -10,7 +10,7 @@ const CV = {
   /* ---------- Header ---------- */
   name: "Waleed Saeed Mohammed Ahmed",
   title: "AI Agents Developer · Mechatronics Engineer",
-  location: "Hoogstraat 8, 3956 NB Leersum, Netherlands",
+  location: "Leersum, Netherlands",
   nationality: "Yemeni",
   born: "1998, Taiz, Yemen",
   email: "waleed.saeed.ma@gmail.com",
